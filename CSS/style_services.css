@@ -1,0 +1,149 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    background-image: url(../images/backgrauend_services.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    font-family: serif;
+    transition: 0.5s;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 12%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: #fff;
+}
+.menu{
+display: none;
+}
+
+
+
+header ul {
+    display: flex;
+    list-style: none;
+    gap: 60px;
+}
+
+header ul li a {
+    position:static;
+    text-decoration: none;
+    color: inherit;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+header ul li a:hover {
+    color: rgb(100, 92, 92);
+    transform: scale(1.4);
+}
+
+nav {
+    height: 8%;
+    margin-top: 50px;
+    text-align: center;
+    font-size: 50px;
+}
+
+main {
+    color: #fff;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+}
+
+h2 {
+    letter-spacing: 1px;
+    font-size: 30px;
+    text-align: center;
+    padding-top: 30px;
+}
+
+p {
+    font-size: 20px;
+    letter-spacing: 1px;
+    text-align: center;
+    padding: 40px;
+}
+
+.design,
+.development,
+.respon,
+.support {
+    max-width: 500px;
+    width: 100%;
+    height: 250px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition: 1s;
+}
+
+.design {
+    background-image: linear-gradient(to bottom, rgba(40, 39, 39, 0.7),
+            rgba(81, 78, 78, 0.4)), url(../images/services.jpg);
+}
+
+.development {
+    background-image: linear-gradient(to bottom, rgba(79, 75, 75, 0.7), rgba(34, 31, 31, 0.4)),
+        url(../images/development.png);
+
+}
+
+.respon {
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.4)),
+        url(../images/last.png);
+
+}
+
+.support {
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.4)),
+        url(../images/support.png);
+    transition: 1s;
+}
+
+div:hover {
+    transform: scale(1.4);
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.4)),
+        url(../images/hover.png);
+}
+
+@media(max-width:768px) {
+    header {
+        height: auto;
+        padding: 10px;
+    }
+    .menu{
+        display: block;
+        font-size: 30px;
+    }
+
+    header ul {
+        display: none;
+    }
+
+    .development,
+    .support,
+    .respon,
+    .design {
+        height: auto;
+        padding: 20px;
+    }
+
+    body {
+        background-size: calc(500%);
+        background-repeat: no-repeat;
+    }
+}

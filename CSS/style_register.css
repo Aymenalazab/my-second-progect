@@ -1,0 +1,74 @@
+body {
+	margin: 0;
+	padding: 0;
+	height: 100vh;
+	background: linear-gradient(to bottom, rgba(79, 75, 75, 0.7), rgba(34, 31, 31, 0.4)), url(../images/image_register.png);
+	background-repeat: no-repeat;
+	background-size: cover;
+	font-family: sans-serif;
+}
+
+.loginBox {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	width: 350px;
+	height: 600px;
+	padding: 80px 40px;
+	box-sizing: border-box;
+	background-color: rgba(5, 5, 5, 0.5);
+
+}
+
+h2 {
+	margin: 0;
+	padding: 0 0 20px;
+	color: rgba(18, 18, 17, 0.836);
+	text-align: center;
+}
+
+.loginBox p {
+	margin: 0;
+	padding: 0;
+	font-weight: bold;
+	color: #fff;
+}
+
+.loginBox input {
+	width: 100%;
+	margin-bottom: 20px;
+}
+
+.loginBox input[type="text"],
+.loginBox input[type="password"] {
+	border: none;
+	border-bottom: 1px solid #fff;
+	background: transparent;
+	outline: none;
+	height: 40px;
+	color: #fff;
+	font-size: 16px;
+}
+
+::placeholder {
+	color: rgba(255, 255, 255, .5);
+}
+
+.loginBox button {
+	border: none;
+	height: 40px;
+	width: 90%;
+	color: #fff;
+	font-size: 16px;
+	background: #392388;
+	cursor: pointer;
+	border-radius: 20px;
+	transition: 0.5s;
+
+}
+
+.loginBox button:hover {
+	background: #8672c7;
+	transform: scale(1.2);
+}

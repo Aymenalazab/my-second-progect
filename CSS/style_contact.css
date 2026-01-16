@@ -1,0 +1,133 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    width: 100%;
+    background-image: url(../images/contact.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    font-family: sans-serif;
+
+}
+
+header {
+    display: flex;
+    height: 20%;
+    justify-self: center;
+    align-self: center;
+}
+
+header p {
+    font-size: 90px;
+    color: #bbbaba;
+}
+
+main {
+   
+    display: flex;
+    height: auto;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+}
+
+aside {
+    padding-top:20px ;
+    color: #fff;
+    font-size: larger;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    gap: 30px;
+}
+
+main form {
+   
+    display: flex;
+    flex-direction: column;
+    height: 80%;
+    width: 30%;
+    gap: 20px;
+    border: 2px solid #978080a2;
+    border-radius: 20%;
+    justify-content: center;
+    align-items: center;
+    backdrop-filter: blur(#be1c1c);
+    padding: 0 20px;
+}
+
+main form p {
+    font-size: 30px;
+    color: #ffffffb2;
+}
+
+main form input {
+    height: 25px;
+    width: 80%;
+    background-color: transparent;
+    border: none;
+    border-bottom: 2px solid #7c6f6fd2;
+    color: #fff;
+}
+
+main form button {
+    height: 40px;
+    width: 60%;
+    border-radius: 30%;
+    background-color: transparent;
+    color: rgb(136, 156, 156);
+    font-size: larger;
+    transition: 0.5s;
+}
+
+main form input:hover {
+    background-color: #bbbaba;
+}
+
+main form button:hover {
+    background-color: blue;
+    color: black;
+    transform: translate(6px);
+}
+
+main form button a {
+    text-decoration: none;
+    color: inherit;
+}
+
+footer {
+    height: 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+footer i {
+    background-color: ;
+    color: blue;
+    padding: 10px;
+    font-size: 30px;
+}
+@media(max-width:768px){
+    header p{
+        font-size: 40px;
+        text-align: center;
+    }
+    main form{
+        width: 90%;
+        height: auto;
+        padding: 20px;
+    }
+    main form input,main form button{
+        width:100% ;
+    }
+    aside{
+        font-size: medium;
+    }
+}

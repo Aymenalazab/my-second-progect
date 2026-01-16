@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../CSS/style_home.css">
+    <title>home</title>
+</head>
+<body>
+    <header>
+        <div class="logo"><h1>A-Alazab</h1></div>
+               <ul>
+                <li><a href="about.html">HOME</a></li>
+                <li><a href="login.html">LOGIN</a></li>
+                <li><a href="contact.html">CONTACT ME</a></li>
+                <li><a href="register.html">REGISTER</a></li>
+            </ul>
+    </header>
+    <nav><h2>Welcome to my websites</h2>
+        <p>I built digital experiences that are clean,and user-centric.
+            Foucsing on preformance and modern asthetics
+        </p>
+    </nav>
+    <section class="section1">
+        <h2>Features</h2>
+        <div class="grid">
+            <div class="card card1">
+                <h3>Modren and responsive design</h3>
+            </div>
+            <div class="card card2">
+              <h3>Fast performance</h3>
+            </div>
+            <div class="card card3">
+              <h3>Easy navagation</h3>
+            </div>
+             <div class="card card4">
+              <h3>continuous technical support</h3>
+            </div>
+        </div>
+    </section>
+    <section class="section2">
+        <h2>services</h2>
+        <div class="services">
+               <div class="serv serv1">
+                <h3>Website UI Design</h3>
+            </div>
+            <div class="serv serv2">
+              <h3>Front-end web development</h3>
+            </div>
+            <div class="serv serv3">
+              <h3>Responsive Website Design</h3>
+            </div>
+             <div class="serv serv4">
+              <h3>Website Maintenance and support</h3>
+            </div> <div class="button">
+            <a href="services.html"><button type="button">All services</button></a>
+            </div>
+        </div>
+    </section>
+    <main>
+        <h2>Some of my designs</h2>
+        <div class="wow"></div>
+    </main>
+     <footer>
+               <i class="fa-brands fa-whatsapp"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-github"></i>
+            <i class="fa-brands fa-facebook-f"></i>
+     </footer>
+   <script src="https://kit.fontawesome.com/9e9696f065.js"
+            crossorigin="anonymous"></script>
+</body>
+</html>
